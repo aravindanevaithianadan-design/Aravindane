@@ -1,234 +1,255 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aravindane%20V&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20CSE%20%7C%20Web%20Dev%20%7C%20AI%20Enthusiast%20%7C%20Youth%20Leader&descAlignY=62&descSize=16" width="100%"/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Aravindane+%F0%9F%91%8B;B.Tech+CSE+%7C+SMVEC+Puducherry+%F0%9F%8E%93;Web+Developer+%7C+AI+%26+Cybersecurity+Enthusiast+%F0%9F%94%90;Zone+President's+Intern+%7C+JCI+India+Zone+16+%F0%9F%8C%90;Building+Tomorrow's+Digital+India+%F0%9F%9A%80)](https://git.io/typing-svg)
+<img src="./assets/banner.svg" alt="Aravindane Vaithianadan" width="100%"/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=aravindanev&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/aravindanev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aravindanev-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aravindanev)
-[![Email](https://img.shields.io/badge/Email-aravindanevaithianadan%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aravindanevaithianadan@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Puducherry%2C%20India-38bdae?style=flat-square&logo=googlemaps&logoColor=white)](https://maps.google.com/?q=Puducherry,India)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aravindanev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aravindanev)
+[![Website](https://img.shields.io/badge/Website-aravindane.cc-1E6BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aravindane.cc)
+[![Email](https://img.shields.io/badge/Email-Say_hello-0B2A6F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aravindanevaithianadan@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=aravindanevaithianadan-design&style=for-the-badge&color=1E6BFF&label=VIEWS)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=4DA3FF&center=true&vCenter=true&width=760&lines=Founder+%C2%B7+Assestor;B.Tech+CSE+%C2%B7+SMVEC+Puducherry;Zone+President's+Intern+%C2%B7+JCI+India+Zone+16;Campus+Ambassador+%C2%B7+E-Cell+IIT+Bombay;Building+for+a+globally+impactful+software+company)](https://aravindane.cc)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## ◈ About
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+> **Aravind** is a B.Tech CSE student at SMVEC, Puducherry, who builds the tools he wished existed while studying. He founded **Assestor**, a multi-product edtech and testing ecosystem, and leads on digital work across JCI, from official websites to zone-wide communications.
 
-```python
-class AravindaneV:
+| | |
+|---|---|
+| 🧭 **Now** | Scaling Assestor · building Clarile, a custom language with its own IDE |
+| 🎓 **Studying** | B.Tech Computer Science & Engineering, SMVEC (2025 – present) |
+| 🌐 **Leadership** | Zone President's Intern, JCI India Zone 16 · Campus Ambassador, E-Cell IIT Bombay · IIC Student Coordinator & AICTE Ambassador, SMVEC |
+| 🎯 **Aiming for** | A globally impactful software company · international leadership within JCI |
+| 🌊 **Fun fact** | Pitched a real coastal tourism plan to the Government of Puducherry |
 
-    name         = "Aravindane V"
-    location     = "Puducherry, India"
-    degree       = "B.Tech — Computer Science & Engineering"
-    college      = "Sri Manakula Vinayagar Engineering College"
-    batch        = "2025 – Present"
+<div align="center">
 
-    stack        = ["HTML", "CSS", "JavaScript", "Python", "IoT"]
-    tools        = ["VS Code", "Git", "GitHub", "Figma"]
-    interests    = ["AI & ML", "Cybersecurity", "Web Dev", "GenAI"]
+![HTML](https://img.shields.io/badge/HTML5-0B2A6F?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1E6BFF?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B2A6F?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E6BFF?style=flat-square&logo=python&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-0B2A6F?style=flat-square&logo=raspberrypi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1E6BFF?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-0B2A6F?style=flat-square&logo=figma&logoColor=white)
 
-    currently_learning = [
-        "Data Structures & Algorithms",
-        "Machine Learning (scikit-learn, TensorFlow)",
-        "Cloud Fundamentals (AWS)",
-        "Cybersecurity Concepts",
-    ]
+</div>
 
-    leadership   = [
-        "Zone President's Intern — JCI India Zone 16",
-        "Chief Executive Director — JCI Pondicherry Metro",
-        "IIC Student Coordinator & AICTE Ambassador — SMVEC",
-    ]
+---
 
-    fun_fact     = "I pitched a real tourism plan to the Govt. of Puducherry 🌊"
+## ◈ Streak Tracker
 
-    def motto(self):
-        return "Lead with purpose. Build with passion. Grow with impact. 🚀"
+<div align="center">
+<table>
+<tr>
+<td align="center" width="260">
+<img src="./assets/owl.svg" alt="Streak owl" width="200"/>
+<br/><sub><b>The night-owl keeps the streak alive.</b></sub>
+</td>
+<td align="center">
+<img src="https://streak-stats.demolab.com?user=aravindanevaithianadan-design&theme=dark&background=0A1628&ring=2F81F7&fire=4DA3FF&currStreakNum=FFFFFF&currStreakLabel=4DA3FF&sideNums=C9D8F0&sideLabels=7FB6FF&dates=7FB6FF&border=1E6BFF&hide_border=false&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" width="480"/>
+</td>
+</tr>
+</table>
+</div>
+
+---
+
+## ◈ Dashboard
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=aravindanevaithianadan-design&show_icons=true&hide_border=false&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&icon_color=2F81F7&border_color=1E6BFF&ring_color=4DA3FF&count_private=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindanevaithianadan-design&layout=compact&hide_border=false&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&border_color=1E6BFF"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aravindanevaithianadan-design&bg_color=0A1628&color=7FB6FF&line=2F81F7&point=FFFFFF&area=true&area_color=1E6BFF&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## ◈ Impact
+
+<div align="center">
+
+| 🌐 | 🌊 | 🛡️ | 🏅 |
+|:---:|:---:|:---:|:---:|
+| **2** | **1** | **3** | **12** |
+| Official websites launched (JCI Pondicherry Metro, JCI India Zone 16) | Proposal presented to the Govt. of Puducherry Tourism Dept. | Industry job simulations (Deloitte ×2, Tata) | Achievements & certifications |
+
+</div>
+
+| Where | What I did |
+|---|---|
+| **Assestor** | Founded a multi-product edtech and testing ecosystem |
+| **JCI India Zone 16** | Zone President's Intern: digital infrastructure, zonal communications, documentation and inter-chapter coordination |
+| **JCI Pondicherry Metro** | Chief Executive Director (DDPCMC): led the digital documentation and communications committee, launched the chapter's official website |
+| **E-Cell IIT Bombay** | Campus Ambassador |
+| **SMVEC** | IIC Student Coordinator & AICTE Ambassador: coordinated Logic League 2026 |
+
+---
+
+## ◈ Quote
+
+<div align="center">
+
+### *"Build the thing that teaches the next builder."*
+
+<sub>Founder's note, Aravind</sub>
+
+</div>
+
+---
+
+## ◈ Journey
+
+```mermaid
+flowchart LR
+    A([🏗️ 2022<br/>Basics of HTML<br/>C-DAC]) --> B([🏛️ 2024<br/>Chief Executive Director<br/>JCI Pondicherry Metro])
+    B --> C([🎓 2025<br/>B.Tech CSE<br/>SMVEC])
+    C --> D([🌐 Jan 2026<br/>Zone President's Intern<br/>JCI India Zone 16])
+    D --> E([🚀 Feb 2026<br/>IIC Coordinator +<br/>AICTE Ambassador])
+    E --> F([🌍 Next<br/>Global software company<br/>+ JCI leadership])
+    style A fill:#0B2A6F,stroke:#4DA3FF,color:#fff
+    style B fill:#0B3FA8,stroke:#4DA3FF,color:#fff
+    style C fill:#1E6BFF,stroke:#BFE0FF,color:#fff
+    style D fill:#0B3FA8,stroke:#4DA3FF,color:#fff
+    style E fill:#0B2A6F,stroke:#4DA3FF,color:#fff
+    style F fill:#050B1A,stroke:#7CC4FF,color:#7CC4FF,stroke-dasharray: 5 5
 ```
 
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack & Tools
-
-**Languages**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-38BDAE?style=flat-square&logo=css3&logoColor=white)
-![IoT](https://img.shields.io/badge/IoT-BF91F3?style=flat-square&logo=raspberrypi&logoColor=white)
-
-**AI / Data**
-
-![GenAI](https://img.shields.io/badge/Generative%20AI-70A5FD?style=flat-square&logo=openai&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-F7DF1E?style=flat-square&logo=googleanalytics&logoColor=black)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-**Cybersecurity**
-
-![Cyber](https://img.shields.io/badge/Cybersecurity-E34F26?style=flat-square&logo=hackthebox&logoColor=white)
-![Deloitte Certified](https://img.shields.io/badge/Deloitte%20Cyber%20Sim-86BC25?style=flat-square&logo=deloitte&logoColor=white)
-
-**Tools & Platforms**
-
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-
----
-
-## 🔥 Streak Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=aravindanevaithianadan-design&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aravindanevaithianadan-design&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/aravindanev)
-
-</div>
-
----
-
----
-
-## 💼 Work Experience
-
 <details>
-<summary><b>🌐 Zone President's Intern (ZPI) — JCI India, Zone 16</b> &nbsp;|&nbsp; <i>Jan 2026 – Present &nbsp;·&nbsp; Puducherry, India</i></summary>
-
+<summary><b>🌐 Zone President's Intern, JCI India Zone 16</b> &nbsp;|&nbsp; <i>Jan 2026 – present</i></summary>
 <br/>
 
-> ![Digital Infrastructure](https://img.shields.io/badge/Digital%20Infrastructure-70A5FD?style=flat-square) ![Zonal Communications](https://img.shields.io/badge/Zonal%20Communications-BF91F3?style=flat-square) ![Documentation](https://img.shields.io/badge/Documentation-38BDAE?style=flat-square) ![Youth Leadership](https://img.shields.io/badge/Youth%20Leadership-F7DF1E?style=flat-square&logoColor=black)
-
-- 🤝 Serving as a key executive aide to the Zone President of **JCI India Zone 16**, one of India's largest youth leadership networks spanning multiple chapters.
-- 🖥️ Supporting **digital infrastructure and zonal communications** to streamline information flow across the zone.
-- 📋 Managing **documentation and inter-chapter coordination**, improving operational transparency and speed of execution.
-- 🌍 Contributing to the operational backbone of a **pan-India youth leadership network**.
+- Executive aide to the Zone President of one of India's largest youth leadership networks.
+- Supports digital infrastructure and zonal communications so information moves faster across chapters.
+- Manages documentation and inter-chapter coordination.
 
 </details>
 
 <details>
-<summary><b>🏛️ Chief Executive Director (DDPCMC) — JCI Pondicherry Metro</b> &nbsp;|&nbsp; <i>2024 – 2026 &nbsp;·&nbsp; Puducherry, India</i></summary>
-
+<summary><b>🏛️ Chief Executive Director (DDPCMC), JCI Pondicherry Metro</b> &nbsp;|&nbsp; <i>2024 – 2026</i></summary>
 <br/>
 
-> ![Web Development](https://img.shields.io/badge/Web%20Development-E34F26?style=flat-square) ![Digital Strategy](https://img.shields.io/badge/Digital%20Strategy-70A5FD?style=flat-square) ![Content Management](https://img.shields.io/badge/Content%20Management-38BDAE?style=flat-square) ![Brand Design](https://img.shields.io/badge/Brand%20Design-BF91F3?style=flat-square)
-
-- 🎯 Led the **Digital Documentation & Promotional Communication Management Committee (DDPCMC)** for JCI Pondicherry Metro.
-- 🌐 **Designed and launched official websites** for both JCI Pondicherry Metro and JCI India Zone 16, providing a centralized digital hub for members, events, and resources.
-- 📈 Improved **digital reach and organizational visibility** by building a centralized communication platform for the chapter.
-- 🗂️ Oversaw brand-aligned content management, ensuring consistent digital presence across all platforms.
+- Led the Digital Documentation & Promotional Communication Management Committee.
+- Designed and launched the official websites for JCI Pondicherry Metro and JCI India Zone 16.
+- Ran brand-aligned content management across the chapter's platforms.
 
 </details>
 
 <details>
-<summary><b>🚀 Student Coordinator (IIC) & AICTE Student Ambassador — SMVEC</b> &nbsp;|&nbsp; <i>Feb 2026 – Present &nbsp;·&nbsp; Puducherry, India</i></summary>
-
+<summary><b>🚀 Student Coordinator (IIC) & AICTE Student Ambassador, SMVEC</b> &nbsp;|&nbsp; <i>Feb 2026 – present</i></summary>
 <br/>
 
-> ![Innovation](https://img.shields.io/badge/Innovation-70A5FD?style=flat-square) ![Entrepreneurship](https://img.shields.io/badge/Entrepreneurship-BF91F3?style=flat-square) ![Event Coordination](https://img.shields.io/badge/Event%20Coordination-38BDAE?style=flat-square) ![AICTE](https://img.shields.io/badge/AICTE%20Ambassador-F7DF1E?style=flat-square&logoColor=black)
-
-- 🏫 Supporting the **Institution's Innovation Council (IIC)** at SMVEC in driving campus-wide entrepreneurship and innovation culture.
-- 🎮 Coordinated **Logic League 2026**, a technical competition event fostering competitive programming and problem-solving skills.
-- 📣 Representing SMVEC as an **AICTE Student Ambassador**, bridging student communities with national-level initiatives.
+- Supports the Institution's Innovation Council in building campus entrepreneurship and innovation culture.
+- Coordinated Logic League 2026, a technical competition built around problem-solving.
+- Represents SMVEC as an AICTE Student Ambassador.
 
 </details>
 
 ---
 
-## 🚀 Featured Projects
+## ◈ Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 Assestor
+Multi-product edtech and testing ecosystem.
+
+</td>
+<td width="50%" valign="top">
+
+### ⌨️ Clarile
+Custom interpreted programming language with a companion IDE.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌊 Project Blue Bay
+Coastal tourism revitalization proposal for Puducherry, presented to the Government of Puducherry Tourism Department.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 JCI India Zone 16 Website
+Official digital hub for members, initiatives, events and resources. Wireframing through deployment.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎓 Udemy Clone
+Fully responsive front-end e-learning marketplace: course browsing, categories, search, filters, cart flow and pricing.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-| 🗂️ Project | 🛠️ Stack | ✨ Highlights |
-|:---|:---:|:---|
-| [**🌊 Project Blue Bay**](#) | Strategic Planning · Research · Analytics | Co-developed a **coastal tourism revitalization proposal** for Puducherry; **presented directly to the Government of Puducherry Tourism Department**. Contributed research on visitor experience improvements and sustainable coastal development strategy. |
-| [**🌐 JCI India Zone 16 Website**](#) | HTML · CSS · JavaScript · Web Design | Designed & deployed the **official digital hub** for JCI India Zone 16 — handling members, initiatives, events & resources. Full-cycle: wireframing → deployment. Elevated the organization's digital presence with brand-aligned design. |
-| [**🎓 Udemy Clone**](#) | HTML · CSS · Responsive Design · UI/UX | Built a **fully responsive front-end e-learning marketplace** inspired by Udemy — complete with course browsing, category navigation, search, filters, cart flow & pricing. Strengthened component-based layout and scalable UI architecture skills. |
+<a href="https://github.com/aravindanevaithianadan-design/LeetSync"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aravindanevaithianadan-design&repo=LeetSync&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&icon_color=2F81F7&border_color=1E6BFF" width="48%"/></a>
+<a href="https://github.com/aravindanevaithianadan-design/PostureFlex"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aravindanevaithianadan-design&repo=PostureFlex&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&icon_color=2F81F7&border_color=1E6BFF" width="48%"/></a>
+<a href="https://github.com/aravindanevaithianadan-design/Quants"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aravindanevaithianadan-design&repo=Quants&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&icon_color=2F81F7&border_color=1E6BFF" width="48%"/></a>
+<a href="https://github.com/aravindanevaithianadan-design/g-c"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aravindanevaithianadan-design&repo=g-c&bg_color=0A1628&title_color=4DA3FF&text_color=C9D8F0&icon_color=2F81F7&border_color=1E6BFF" width="48%"/></a>
 
 </div>
 
 ---
 
-## 🏅 Achievements & Certifications
+## ◈ Achievements & Certifications
 
 <div align="center">
 
-| 🏆 | Achievement | Details |
+| | Achievement | Details |
 |:---:|:---|:---|
-| 🔐 | **Deloitte Australia — Cyber Job Simulation** | Completed industry-grade cybersecurity simulation (2026) |
-| 💻 | **Deloitte Australia — Technology Job Simulation** | Completed technology consulting simulation (2026) |
-| 🤖 | **Tata — GenAI Powered Data Analytics Simulation** | Hands-on experience with AI-driven analytics workflows (2026) |
-| 🌟 | **Innovation Ambassador (Advanced Level)** | MoE's Innovation Cell — Advanced Level certification (2026) |
+| 🔐 | **Deloitte Australia, Cyber Job Simulation** | Industry-grade cybersecurity simulation (2026) |
+| 💻 | **Deloitte Australia, Technology Job Simulation** | Technology consulting simulation (2026) |
+| 🤖 | **Tata, GenAI Powered Data Analytics Simulation** | AI-driven analytics workflows (2026) |
+| 🌟 | **Innovation Ambassador (Advanced Level)** | MoE's Innovation Cell (2026) |
 | 🔄 | **IA Training "Reskilling"** | MoE's Innovation Cell upskilling programme (2026) |
-| 📡 | **Introduction to IoT** | NPTEL certification — Internet of Things (2026) |
+| 📡 | **Introduction to IoT** | NPTEL (2026) |
 | 🌐 | **JavaScript Essentials 1** | Cisco Networking Academy (2026) |
-| 🖥️ | **Computer Science Practices** | Model Examination — Computer Society of India (2025) |
-| 🐍 | **Basics of Python** | C-DAC certification (2024) |
-| 🏗️ | **Basics of HTML** | C-DAC certification (2022) |
-| 🌊 | **Project Blue Bay** | Tourism proposal presented to Govt. of Puducherry Tourism Dept. (2026) |
-| 🌐 | **JCI Zone President's Intern** | Supporting one of India's largest youth leadership networks (2026) |
+| 🖥️ | **Computer Science Practices** | Computer Society of India, model examination (2025) |
+| 🐍 | **Basics of Python** | C-DAC (2024) |
+| 🏗️ | **Basics of HTML** | C-DAC (2022) |
+| 🌊 | **Project Blue Bay** | Proposal presented to the Govt. of Puducherry Tourism Dept. (2026) |
+| 🌐 | **JCI Zone President's Intern** | Supporting a pan-India youth leadership network (2026) |
 
 </div>
 
 ---
 
-## 🎓 Education & 📚 Currently Learning
+## ◈ Education
 
 <div align="center">
 
 | 🏫 Degree | 🏛️ Institution | 📅 Year |
 |:---|:---|:---:|
-| **B.Tech — Computer Science & Engineering** | Sri Manakula Vinayagar Engineering College, Puducherry | 2025 – Present |
+| **B.Tech, Computer Science & Engineering** | Sri Manakula Vinayagar Engineering College, Puducherry | 2025 – present |
 | **Higher Secondary (Class XII)** | St. Patrick Higher Secondary School, Pondicherry | 2012 – 2025 |
 
 </div>
 
-<br/>
-
-```text
-📚 Currently Learning & Exploring
-
-  🧱 Data Structures & Algorithms  →  Arrays, Trees, Graphs, Dynamic Programming
-  🤖 Artificial Intelligence       →  ML fundamentals, scikit-learn, Neural Networks
-  🔐 Cybersecurity                 →  Network Security, Ethical Hacking concepts, CTF
-  ☁️  Cloud Computing              →  AWS Fundamentals, Cloud Architecture basics
-  🌐 Full-Stack Development        →  React.js, Node.js, REST APIs
-  📊 Data Analytics                →  Pandas, NumPy, Data Visualization
-  🔗 IoT Systems                   →  Embedded Systems, Sensor Networks, MQTT
-```
-
 ---
+
+## ◈ Let's Connect
 
 <div align="center">
 
-### 💬 Let's Connect & Collaborate!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aravindanev)
+[![Website](https://img.shields.io/badge/Personal_Website-1E6BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aravindane.cc)
+[![Email](https://img.shields.io/badge/Email-0B2A6F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aravindanevaithianadan@gmail.com)
 
-*"Lead with purpose. Build with passion. Grow with impact."* 🚀
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aravindanev)
-[![Email](https://img.shields.io/badge/Send%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aravindanevaithianadan@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aravindanev)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,30&height=120&section=footer" width="100%"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
