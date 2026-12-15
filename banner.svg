@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B1A"/>
+      <stop offset="0.55" stop-color="#0B2A6F"/>
+      <stop offset="1" stop-color="#1E6BFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#7CC4FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7CC4FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#6AA8FF" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+  <circle cx="1040" cy="70" r="120" fill="none" stroke="#9CD0FF" stroke-opacity="0.25">
+    <animate attributeName="r" values="110;130;110" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1040" cy="70" r="70" fill="none" stroke="#9CD0FF" stroke-opacity="0.35">
+    <animate attributeName="r" values="64;78;64" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="70" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF" letter-spacing="1">
+    Aravindane Vaithianadan
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+  </text>
+  <text x="72" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#BFE0FF">
+    Founder of Assestor  ·  CSE @ SMVEC  ·  Building tools that make learning measurable
+    <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="1.2s" fill="freeze"/>
+  </text>
+  <rect x="72" y="222" width="180" height="4" rx="2" fill="#4DA3FF">
+    <animate attributeName="width" values="0;180;120;180" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="72" y="268" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8FC2FF" fill-opacity="0.9">Puducherry, India  ·  JCI Zone 16  ·  E-Cell IIT Bombay</text>
+</svg>
